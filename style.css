@@ -1,0 +1,969 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+.menu-toggle {
+    display: none; 
+    font-size: 24px;
+    background: none;
+    border: none;
+    color: #333;
+    cursor: pointer;
+}
+/* Navigation Bar Styling */
+.navbar {
+    background-color: #fff;
+    padding: 15px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #000;
+    text-decoration: none;
+}
+
+.navbar nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar nav ul li {
+    margin-left: 30px;
+}
+
+.navbar nav ul li a {
+    text-decoration: none;
+    color: #555;
+    font-weight: bold;
+    padding-bottom: 5px;
+    transition: color 0.3s ease, border-bottom 0.3s ease; 
+}
+
+/* Navigation Link Hover Effect */
+.navbar nav ul li a:hover {
+    color: #28a745; 
+    border-bottom: 2px solid #28a745; 
+}
+
+/* Hero Section Styling */
+.hero {
+    background-color: #f8f9fa;
+    text-align: center;
+    padding: 80px 0;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 0;
+    animation: fadeInDown 1s ease; 
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-top: 10px;
+    animation: fadeIn 1.5s ease; 
+}
+
+.hero .highlight {
+    color: #28a745;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #666;
+    margin-top: 20px;
+    animation: fadeInUp 1s ease; 
+}
+
+/* Buttons Styling */
+.btn-primary {
+    background-color: #28a745;
+    color: #fff;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: transform 0.3s ease, background-color 0.3s ease; 
+}
+
+.btn-primary:hover {
+    background-color: #218838; 
+    transform: scale(1.05); 
+}
+.services-overview {
+    padding: 60px 0;
+}
+
+.services-overview .container {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.card {
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    width: 30%;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+
+/* Card Hover Effect */
+.card:hover {
+    transform: translateY(-10px); 
+    box-shadow: 0 12px 24px rgba(0,0,0,0.1); 
+}
+
+.card h3 {
+    font-size: 24px;
+    margin-top: 0;
+}
+
+.btn-secondary {
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+     text-decoration: none; 
+    display: inline-block; 
+}
+
+.btn-secondary:hover {
+    background-color: #0056b3;
+}
+
+/* Footer Styling */
+.footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+
+/* Keyframe Animations */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+
+
+
+              /* jobs  */
+
+.page-header {
+    background-color: #f0f8f0; 
+    text-align: center;
+    padding: 60px 0;
+    border-bottom-left-radius: 50% 20%;
+    border-bottom-right-radius: 50% 20%;
+}
+
+.page-header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+    animation: fadeInDown 1s ease;
+}
+
+.page-header p {
+    font-size: 18px;
+    color: #555;
+    max-width: 600px;
+    margin: 0 auto;
+    animation: fadeInUp 1s ease;
+}
+.job-categories {
+    padding: 50px 0;
+}
+
+.job-categories .container {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 20px;
+}
+
+.category-box {
+    border: 1px solid #ddd;
+    border-radius: 30px;
+    padding: 15px 30px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease; 
+    background-color: #fff;
+}
+
+/*  Category Box Hover Effect */
+.category-box:hover {
+    background-color: #28a745; 
+    color: #fff; 
+    border-color: #28a745;
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+.top-jobs {
+    padding: 40px 0;
+    background-color: #f8f9fa;
+}
+
+.top-jobs h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.job-listing {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    padding: 20px 25px;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+.job-listing:hover {
+    transform: translateX(10px); 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.job-listing span {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.btn-apply {
+    background-color: #28a745;
+    color: #fff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-apply:hover {
+    background-color: #218838; 
+}
+
+/* Call to Action (CTA) Section Styling */
+.cta-section {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.cta-section h2 {
+    font-size: 36px;
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+}
+
+.cta-section p {
+    font-size: 16px;
+    color: #666;
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+}
+
+
+
+
+            /* success */
+
+.clients-section {
+    padding: 80px 0;
+    text-align: center;
+    background-color: #ffffff; 
+}
+
+.clients-section h2 {
+    font-size: 36px; 
+    color: #333;
+    margin-bottom: 50px;
+}
+
+.logos-container {
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    flex-wrap: wrap; 
+    gap: 50px 70px; 
+}
+
+.logo-item img {
+    max-width: 160px;
+    height: auto; 
+   
+    transition: all 0.3s ease-in-out;
+}
+.logo-item img:hover {
+   transform: scale(1.1); 
+}
+.container {
+    max-width: 1170px;
+    margin: auto;
+    padding: 0 15px;
+}
+/* Client Logo Hover Effect */
+.client-logos img:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+/* Testimonials Section Styling */
+.testimonials {
+    background-color: #f8f9fa; 
+    padding: 60px 0;
+}
+
+.testimonials h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.testimonial-cards {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.testimonial-card {
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-left: 5px solid #28a745; 
+    border-radius: 8px;
+    padding: 30px;
+    max-width: 350px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Testimonial Card Hover Effect */
+.testimonial-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+}
+
+.testimonial-card .user-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%; 
+    background-color: #333; 
+    margin: 0 auto 20px auto;
+}
+
+.testimonial-card p {
+    font-size: 18px;
+    font-style: italic;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.testimonial-card .stars {
+    color: #f0ad4e; 
+    font-size: 24px;
+}
+
+
+/* pricing */
+
+/* Pricing Page Styling */
+.pricing-page-container {
+    padding: 60px 0;
+}
+
+.pricing-category {
+    margin-bottom: 60px;
+}
+
+.pricing-category h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.pricing-cards-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap; 
+}
+
+.pricing-card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 15px;
+    padding: 30px;
+    width: 300px;
+    display: flex;
+    flex-direction: column; 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Pricing Card Hover Effect */
+.pricing-card:hover {
+    transform: scale(1.05); 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.pricing-card h3 {
+    font-size: 22px;
+    color: #28a745; 
+    margin-top: 0;
+}
+
+.pricing-card p {
+    color: #666;
+    flex-grow: 1; 
+}
+
+.pricing-card .price {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 15px 0;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+}
+
+.price .discount-price {
+    font-size: 28px;
+    color: #333;
+}
+
+.price .original-price {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 18px;
+    margin-left: 10px;
+}
+
+.pricing-card h4 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.pricing-card ul {
+    list-style: '✔ '; 
+    padding-left: 20px;
+    color: #555;
+    flex-grow: 1; 
+}
+
+.pricing-card ul li {
+    margin-bottom: 8px;
+}
+
+.pricing-card .btn-primar {
+    margin-top: auto; 
+}
+.btn-primary {
+    background-color: #28a745;
+    color: #fff;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    text-decoration: none; 
+    display: inline-block; 
+}
+
+
+
+
+/* services */
+
+
+.service-options {
+    padding: 60px 0;
+}
+
+.service-options .container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.service-option-card {
+    background: #fff;
+    border: 1px solid #e9e9e9;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    width: 280px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-option-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+.service-option-card img {
+    height: 80px;
+    margin-bottom: 20px;
+}
+
+.service-option-card h3 {
+    font-size: 22px;
+}
+
+.service-option-card .btn-secondary {
+    margin-top: 15px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+
+/* Problem & Solution Section */
+.problem-solution-section {
+    padding: 60px 0;
+    background-color: #f8f9fa;
+}
+
+.problem-solution-block {
+    display: flex;
+    gap: 40px;
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    margin-bottom: 40px;
+}
+
+.problem-content, .solution-content {
+    width: 50%;
+}
+
+.problem-content h3 {
+    color: #d9534f; 
+}
+
+.solution-content h3 {
+    color: #28a745; 
+}
+
+.problem-solution-block h3 {
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.problem-solution-block p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.solution-content .btn-apply {
+    margin-top: 20px;
+}
+
+
+/* contact */
+
+/* Contact Page Styling ("Schedule Call")  */
+.contact-page-container {
+    padding: 80px 0;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    min-height: 70vh; 
+}
+
+.contact-layout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+/* Left Side: Image */
+.contact-image-section {
+    width: 45%;
+    animation: fadeInLeft 1s ease;
+}
+
+.contact-image-section img {
+    max-width: 100%;
+    border-radius: 15px;
+}
+
+/* Right Side: Content */
+.contact-content-section {
+    width: 50%;
+    animation: fadeInRight 1s ease;
+    text-align: left;
+}
+
+.contact-content-section h1 {
+    font-size: 42px;
+    margin-top: 0;
+}
+
+.contact-content-section p {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.contact-content-section .btn-primary {
+    font-size: 20px;
+    padding: 18px 40px;
+}
+
+
+/* Keyframe Animations for Contact Page */
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+
+
+    
+    }
+}
+
+
+/* login page */
+
+/* Login Page Styling */
+.login-container {
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; 
+    padding: 20px;
+}
+
+.login-box {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px; 
+    text-align: center;
+    animation: fadeIn 0.5s ease;
+}
+
+.login-box .logo {
+    display: inline-block;
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+.login-box h2 {
+    margin: 0 0 10px 0;
+    font-size: 24px;
+}
+
+.login-box p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.login-box form {
+    text-align: left;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box; 
+}
+
+.login-box .btn-primary {
+    width: 100%;
+    padding: 15px;
+    margin-top: 10px;
+}
+
+.login-footer {
+    margin-top: 25px;
+    color: #555;
+}
+
+.login-footer a {
+    color: #28a745;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+
+
+/* Footer Style */
+.footer {
+    background-color: #24262b;
+    padding: 70px 0 0; 
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif; 
+}
+
+.footer-container {
+    max-width: 1170px;
+    margin: auto;
+    padding: 0 15px;
+}
+
+.footer-row {
+    display: flex;
+    flex-wrap: wrap; 
+}
+
+.footer-col {
+    width: 25%;
+    padding: 0 15px;
+    margin-bottom: 30px;
+}
+
+.footer-col h4 {
+    font-size: 18px;
+    color: #ffffff;
+    text-transform: capitalize;
+    margin-bottom: 35px;
+    font-weight: 500;
+    position: relative;
+}
+
+/* Heading ke neeche underline */
+.footer-col h4::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    background-color: #e91e63;
+    height: 2px;
+    box-sizing: border-box;
+    width: 50px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li:not(:last-child) {
+    margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+    font-size: 16px;
+    text-transform: capitalize;
+    color: #bbbbbb;
+    text-decoration: none;
+    font-weight: 300;
+    display: block;
+    transition: all 0.3s ease;
+}
+
+.footer-col ul li a:hover {
+    color: #ffffff;
+    padding-left: 8px;
+}
+
+.footer-col .social-links a {
+    display: inline-block;
+    height: 40px;
+    width: 40px;
+    background-color: rgba(255, 255, 255, 0.2);
+    margin: 0 10px 10px 0;
+    text-align: center;
+    line-height: 40px;
+    border-radius: 50%;
+    color: #ffffff;
+    transition: all 0.5s ease;
+}
+
+.footer-col .social-links a:hover {
+    color: #24262b;
+    background-color: #ffffff;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    border-top: 1px solid #555;
+}
+
+.footer-bottom p {
+    font-size: 14px;
+    color: #bbbbbb;
+    margin: 0;
+}
+
+
+                         /* media query */
+
+/* For Tablets & smaller screens (992px and below) */
+@media (max-width: 992px) {
+    /* Homepage */
+    .hero h1 { font-size: 44px; }
+    .hero h2 { font-size: 36px; }
+    .services-overview .container { flex-wrap: wrap; }
+    .card { width: 48%; margin-bottom: 25px; }
+
+    /*Success Page*/
+    .testimonial-card { width: 48%; }
+}
+
+/* For Tablets & Mobiles */
+@media (max-width: 768px) {
+    /* Navbar (All Pages)  */
+    .menu-toggle { display: block; margin-left: auto; }
+    .navbar nav ul {
+        display: none; flex-direction: column; position: absolute;
+        top: 75px; left: 0; width: 100%;
+        background-color: white; box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        text-align: center; gap: 0;
+    }
+    .navbar nav ul.active { display: flex; }
+    .navbar nav li { padding: 15px 0; border-bottom: 1px solid #f0f0f0; }
+
+    /* General Page Headers*/
+    .page-header h1 { font-size: 38px; }
+
+    /* Homepage  */
+    .hero { height: auto; padding: 80px 0; }
+    .hero h1 { font-size: 36px; }
+    .hero h2 { font-size: 28px; }
+    .hero p { font-size: 16px; }
+    .services-overview .container { flex-direction: column; align-items: center; }
+    .card { width: 90%; }
+
+    /*Jobs Page */
+    .job-listing { flex-direction: column; align-items: flex-start; gap: 15px; }
+    .job-listing span { font-size: 16px; }
+    .btn-apply { width: 100%; text-align: center; }
+    .cta-section h2 { font-size: 24px; }
+
+    /* Success Page*/
+    .clients-section h2 { font-size: 28px; }
+    .logos-container { gap: 40px; }
+    .logo-item img { max-width: 120px; }
+    .testimonial-cards { flex-direction: column; align-items: center; }
+    .testimonial-card { width: 90%; }
+
+    /*Services Page*/
+    .service-options .container { flex-direction: column; align-items: center; }
+    .service-option-card { width: 90%; }
+    .problem-solution-block { flex-direction: column; }
+    .problem-content, .solution-content { width: 100%; }
+
+    /*Footer (All Pages)*/
+    .footer-col { width: 50%; margin-bottom: 30px; }
+
+    /* CONTACT PAGE (NEW STYLES)  */
+    .contact-layout {
+        flex-direction: column; 
+        padding: 20px;
+    }
+    .contact-image-section, .contact-content-section {
+        width: 100%; 
+    }
+    .contact-image-section {
+        display: none; 
+    }
+    .contact-content-section h1 {
+        font-size: 32px;
+    }
+}
+
+/* For Small Mobile Phones (576px and below) */
+@media (max-width: 576px) {
+    /*  Footer */
+    .footer-col {
+        width: 100%; 
+    }
+
+}
